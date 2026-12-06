@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Zach! 👋
+[LinkedIn Profile]([https://www.linkedin.com/in/your-username/](https://www.linkedin.com/in/zachery-robinson-3b3179255/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BjvTHWjD5SumxF%2B8EwjQfYA%3D%3D))
 
-<!--
-**ZacheryR301/ZacheryR301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at Kennesaw State University
 
-Here are some ideas to get you started:
+Aspiring SOC Analyst | Interested in Blue Team Operations and Threat Detection
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I'm a cybersecurity student developing hands-on experience in network security, threat detection, and security monitoring. I'm building practical projects and labs to strengthen my technical skills and prepare for a career in cybersecurity.
+
+## Technical Skills
+- **Network Analysis:** Wireshark
+- **Intrusion Detection:** Suricata
+- **SIEM:** Splunk
+- **Operating Systems:** Windows, Linux
+- **Security Concepts:** Network protocols, IDS, log analysis, threat detection
+
+## Certifications
+- Google Cybersecurity Professional Certificate
+
+## Projects
+*Currently building my cybersecurity portfolio. Projects will be added as I complete hands-on labs and investigations.*
+
+## Career Interests
+- Security Operations Center (SOC)
+- Blue Team Operations
+- Threat Detection and Incident Response

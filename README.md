@@ -1,5 +1,5 @@
 # Hi, I'm Zach! 👋
-<a href= https://https://www.linkedin.com/in/zachery-robinson-3b3179255/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BjvTHWjD5SumxF%2B8EwjQfYA%3D%3D><img src="https://img.shields.io/badge/-LinkedIn-072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a
+[LinkedIn](https://www.linkedin.com/in/zachery-robinson-3b3179255/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BjvTHWjD5SumxF%2B8EwjQfYA%3D%3D)
 Cybersecurity student at Kennesaw State University
 
 Aspiring SOC Analyst | Interested in Blue Team Operations and Threat Detection
